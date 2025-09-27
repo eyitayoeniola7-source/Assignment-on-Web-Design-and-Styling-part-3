@@ -1,0 +1,47 @@
+/*Reset to some default spacing */
+body, h1, h2, p, ul {
+    padding: 0;
+    margin: 0;
+}
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.8;
+}
+/* HEADER */
+header {
+    background-color: rgb(3, 3, 158);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/*MAIN CONTENT */
+main {
+    background-color: #f5f5f5;
+    padding: 30px;
+}
+
+/* LIST SECTION */
+.list-section ul {
+    list-style: none;
+    padding: 0px;
+}
+.list-section li {
+    padding: 10px;
+    margin: 5px 0px;
+}
+/* Odd and even styling */
+.list-section li:nth-child(odd) {
+    background-color: #ddc393;
+}
+.list-section li:nth-child(even) {
+    background-color: #babcbe;
+}
+
+/* FOOTER */
+footer {
+    background-color: black;
+    color: #f4f4f4;
+    text-align: center;
+    padding: 12px;
+}
